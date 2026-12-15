@@ -160,7 +160,7 @@ License
 This project is provided for educational and demonstration purposes. You may adapt it for learning and non-commercial projects with appropriate attribution.
 
 ---
-
+![ESP32-CAM Wi-Fi Live Video Streaming - Rajan Robotics](ESP32_CAM_WiFi_Live_Video_Streaming.png)
 ---
 
 Rajan Robotics – Vision to Reality
